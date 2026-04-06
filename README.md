@@ -1,9 +1,9 @@
 # Nashville Housing Data Cleaning (MySQL)
 
-Project Overview
+--Project Overview
 This project focuses on transforming messy housing data into a structured, analysis-ready format. Using MySQL in VS Code, I cleaned over 50,000 rows of data by fixing null values, splitting complex strings, and standardizing inconsistent entries.
 
-🛠️ Key SQL Techniques Used
+--Key SQL Techniques Used
 Self-Joins: Populated missing PropertyAddress data by joining the table to itself on matching ParcelID.
 
 String Manipulation: Used SUBSTRING_INDEX and LOCATE to split the PropertyAddress and OwnerAddress into separate columns (Street, City, State).
@@ -14,7 +14,7 @@ Window Functions: Utilized ROW_NUMBER() with PARTITION BY to identify and handle
 
 Data Type Formatting: Cleaned and updated date strings to a standard SQL format.
 
-💻 Environment
+--Environment
 Editor: VS Code
 
 Database: MySQL Server
